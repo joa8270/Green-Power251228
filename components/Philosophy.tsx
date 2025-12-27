@@ -15,7 +15,7 @@ const philosophyCards = [
         alt: 'Vision'
     },
     {
-        title: '核心價值',
+        title:  '核心價值',
         description: (
             <>
                 智慧科技 (Smart Tech) <br />
